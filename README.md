@@ -27,6 +27,8 @@
 </tr>
 </table>
 
+<p align="center"><img src="transformer.svg" width="100%" alt="Animated transformer: tokens, embeddings, self-attention, feed-forward, softmax" /></p>
+
 ## `01` Skills
 
 <table width="100%">
@@ -83,11 +85,15 @@
 | 🐦 [**flappy-bird-neat**](https://github.com/vishnuvinod001/flappy-bird-neat) | NEAT agent that learns to play Flappy Bird |
 | 🌐 [**Portfolio**](https://YOUR-PORTFOLIO-URL) | 3D scroll through a transformer, RAG and an atom |
 
-## `04` Problem solving on LeetCode
+## `04` Experience
 
-<p align="center">
-<img src="https://leetcard.jacoblin.cool/vishnuvinod03?theme=dark&ext=heatmap" width="100%" />
-</p>
+**Application Developer Intern** · Amrita Institute of Medical Sciences (AIMS), Kochi · Digital Transformation · *Jul 2026 – Present*
+
+→ Built an **AI resume parser on vLLM** that extracts structured candidate data from PDFs and fills recruitment forms<br />
+→ Automated **ticket creation from Outlook emails** with department assignment and tracking<br />
+→ Building a **central HR platform**: employee records, biometric attendance, shift scheduling<br />
+→ Migrated **pathology records** from a live SQL Server database into Frappe<br />
+→ Rebuilt **procurement request and approval workflows** for a system dormant for about 16 years
 
 ## `05` Signal
 
