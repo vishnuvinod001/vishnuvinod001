@@ -1,113 +1,102 @@
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · vishnuvinod001</sub></p>
-<h1>Vishnu Vinod</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>CS student building AI agents, intelligent systems, and real-world applications. Exploring ML, DL, Blockchain, and Software Engineering.</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Kochi</sub></p>
-<p><a href="https://github.com/vishnuvinod001">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/67230069?v=4" width="180" alt="Vishnu Vinod GitHub avatar" />
-</td>
-</tr>
-</table>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,55:1b1f5e,100:5ce1ff&height=210&section=header&text=vishnu.vinod&fontColor=ffffff&fontSize=58&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20Agentic%20AI%20%C2%B7%20MCP%20%C2%B7%20LLMs&descAlignY=66" />
+
+<a href="https://github.com/vishnuvinod001"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=5CE1FF&center=true&vCenter=true&width=720&lines=Building+agents+that+plan%2C+remember+and+act;MCP+tools+%C2%B7+RAG+%C2%B7+local+LLMs;GHOST%3A+my+personal+AI+operating+system;Open+to+AI+%2F+Agentic+AI+Engineer+roles" alt="typing" /></a>
+
+<br />
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-5CE1FF?style=for-the-badge&labelColor=0A0F2C&color=5CE1FF)](https://YOUR-PORTFOLIO-URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-8B7BFF?style=for-the-badge&labelColor=0A0F2C&color=8B7BFF)](https://linkedin.com/in/vinodvishnu)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFB347?style=for-the-badge&labelColor=0A0F2C&color=FFB347)](https://leetcode.com/u/vishnuvinod03)
+[![Email](https://img.shields.io/badge/Email-FF6B8B?style=for-the-badge&labelColor=0A0F2C&color=FF6B8B)](mailto:kulathoorvishnu@gmail.com)
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
-
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · HTML · CSS</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>10 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>227 contributions · 104 active days</p></td>
-</tr>
-</table>
-
-<p><sub>CS student building AI agents, intelligent systems, and real-world applications. Exploring ML, DL, Blockchain, and Software Engineering.</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>10</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>227</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vishnuvinod001"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=vishnuvinod001&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67230069%3Fv%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=vishnuvinod001&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67230069%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Vishnu Vinod GitHub proof metrics" />
-</picture></a>
-</p>
-
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=vishnuvinod001&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67230069%3Fv%3D4&repos=vishnuvinod001%2Fdsa-python-practice%2Cvishnuvinod001%2Fflappy-bird-neat&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=vishnuvinod001&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67230069%3Fv%3D4&repos=vishnuvinod001%2Fdsa-python-practice%2Cvishnuvinod001%2Fflappy-bird-neat&v=recruiter-projects-1&mode=dark" width="100%" alt="Vishnu Vinod selected projects" />
-</picture>
+<td width="66%" valign="middle">
+<p><sub>AI ENGINEER · KOCHI, INDIA</sub></p>
+<h2>I build agentic AI systems</h2>
+<p>LLM apps with <strong>tool use through MCP</strong>, <strong>persistent memory</strong> and <strong>RAG on local models</strong>. Also automating real hospital workflows at AIMS Kochi.</p>
+<p><strong>🟢 Open to AI Engineer / Agentic AI Engineer roles</strong></p>
 </td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/vishnuvinod001/dsa-python-practice">dsa-python-practice</a></h3>
-<p>Structured DSA practice in Python for interview preparation and problem solving.</p>
-<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/vishnuvinod001/dsa-python-practice">Read the repository →</a></p>
+<td width="34%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/67230069?v=4" width="170" alt="Vishnu Vinod" />
 </td>
 </tr>
 </table>
 
+## `01` Skills
+
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/vishnuvinod001/flappy-bird-neat">flappy-bird-neat</a></h3><p>AI learns to play Flappy Bird using NEAT (NeuroEvolution of Augmenting Topologies) and Pygame.</p><p><sub>Python · ⭐ 0</sub></p></td>
+<td width="33%" valign="top">
+<h3>🔎 LLMs and RAG</h3>
+<img src="https://img.shields.io/badge/LLM%20applications-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/RAG-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/Embeddings-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/FAISS-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/Ollama-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/vLLM-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/NLP-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/NEAT-141B4D?style=flat-square" />
+</td>
+<td width="33%" valign="top">
+<h3>🤖 Agentic AI</h3>
+<img src="https://img.shields.io/badge/MCP-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/Tool--augmented%20reasoning-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/Persistent%20memory-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/Local%20LLMs-141B4D?style=flat-square" />
+</td>
+<td width="33%" valign="top">
+<h3>⚙️ Backend</h3>
+<img src="https://img.shields.io/badge/FastAPI-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/Django-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/REST%20APIs-141B4D?style=flat-square" />
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3>💻 Languages</h3>
+<img src="https://img.shields.io/badge/Python-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/Java-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/C-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/JavaScript-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/SQL-141B4D?style=flat-square" />
+</td>
+<td valign="top">
+<h3>🗄️ Databases and frameworks</h3>
+<img src="https://img.shields.io/badge/SQLite-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/SQL%20Server-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/Frappe-141B4D?style=flat-square" />
+</td>
+<td valign="top">
+<h3>🧰 Tools</h3>
+<img src="https://img.shields.io/badge/Git-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/GitHub-141B4D?style=flat-square" /> <img src="https://img.shields.io/badge/MCP-141B4D?style=flat-square" />
+</td>
 </tr>
 </table>
 
-<h2>Technical toolkit</h2>
+## `02` Flagship: GHOST 👻
+
+<table width="100%">
+<tr>
+<td valign="top">
+<p><strong>A personal AI operating system that runs locally.</strong></p>
+<p>🧩 <strong>MCP tools</strong> for browser and filesystem actions<br />
+💾 <strong>Persistent memory</strong> in SQLite + <strong>FAISS</strong> retrieval<br />
+🦙 <strong>Ollama</strong> local LLM · ⚡ <strong>FastAPI</strong> backend<br />
+🎙️ Voice in/out, terminal and chat interface</p>
+</td>
+</tr>
+</table>
+
+## `03` Other builds
+
+| Project | What it does |
+|---|---|
+| 🧠 **Image region control** | Training-free GALIP + SAM + CLIP pipeline, 78% region-selection accuracy |
+| 🏥 **Hospital automation (AIMS)** | Facilities ticketing, HR management and resume bank on Frappe |
+| 🐦 [**flappy-bird-neat**](https://github.com/vishnuvinod001/flappy-bird-neat) | NEAT agent that learns to play Flappy Bird |
+| 🌐 [**Portfolio**](https://YOUR-PORTFOLIO-URL) | 3D scroll through a transformer, RAG and an atom |
+
+## `04` Problem solving on LeetCode
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=vishnuvinod001&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67230069%3Fv%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=vishnuvinod001&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67230069%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Vishnu Vinod technology stack" />
-</picture>
+<img src="https://leetcard.jacoblin.cool/vishnuvinod03?theme=dark&ext=heatmap" width="100%" />
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>43% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>19% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>15% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>12% of public code</sub></td>
-<td width="20%" align="center"><strong>C++</strong><br /><sub>3% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
+## `05` Signal
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=vishnuvinod001&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67230069%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=vishnuvinod001&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F67230069%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Vishnu Vinod contribution activity" />
-</picture>
+<img src="https://github-readme-stats.vercel.app/api?username=vishnuvinod001&show_icons=true&hide_border=true&bg_color=0A0F2C&title_color=5CE1FF&icon_color=8B7BFF&text_color=ffffff" height="165" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=vishnuvinod001&background=0A0F2C&ring=5CE1FF&fire=FFB347&currStreakLabel=ffffff&sideLabels=ffffff&currStreakNum=5CE1FF&sideNums=ffffff&dates=9aa4d4&hide_border=true" height="165" />
+</p>
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vishnuvinod001&bg_color=0A0F2C&color=5CE1FF&line=8B7BFF&point=ffffff&area=true&hide_border=true" width="100%" />
 </p>
 
-<hr />
-
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/vishnuvinod001">GitHub</a></td>
-</tr>
-</table>
-
-<p align="center"><sub>Vishnu Vinod · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vishnuvinod001">GitSkins</a></sub></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5ce1ff,50:1b1f5e,100:050816&height=120&section=footer&animation=twinkling&text=Let%E2%80%99s%20build%20something%20agentic&fontColor=ffffff&fontSize=26&fontAlignY=35" />
